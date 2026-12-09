@@ -1,0 +1,9 @@
+outputs/
+data/raw/*
+!data/raw/README.md
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+.Rhistory

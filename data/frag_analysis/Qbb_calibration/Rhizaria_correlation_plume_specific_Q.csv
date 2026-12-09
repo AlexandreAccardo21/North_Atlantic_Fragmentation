@@ -1,0 +1,5 @@
+predictor,efficiency,spearman_rho,p_perm,n
+rhizaria_total_mean_nb_m3_meso,Qbb = 0.024 (central),0.6421568627450981,0.0073,17
+rhizaria_total_mean_nb_m3_meso,plume-specific Qbb,0.6299019607843138,0.0084,17
+rhizaria_total_mean_nb_m3_surf,Qbb = 0.024 (central),0.5392156862745099,0.028,17
+rhizaria_total_mean_nb_m3_surf,plume-specific Qbb,0.5441176470588236,0.0267,17

@@ -1,0 +1,33 @@
+uncertainty_source,Global_Contribution_Percentage,variable,depth_range
+Natural Variability (lower),45.3,frag_rate,upper_mesopelagic
+w_bbs Sensitivity (lower),34.0,frag_rate,upper_mesopelagic
+K Sensitivity (lower),18.3,frag_rate,upper_mesopelagic
+W_bbl Regression Error (lower),2.4,frag_rate,upper_mesopelagic
+Natural Variability (upper),47.3,frag_rate,upper_mesopelagic
+w_bbs Sensitivity (upper),32.6,frag_rate,upper_mesopelagic
+K Sensitivity (upper),17.7,frag_rate,upper_mesopelagic
+W_bbl Regression Error (upper),2.5,frag_rate,upper_mesopelagic
+Natural Variability (lower),49.8,frag_rate,lower_mesopelagic
+w_bbs Sensitivity (lower),43.8,frag_rate,lower_mesopelagic
+K Sensitivity (lower),4.6,frag_rate,lower_mesopelagic
+W_bbl Regression Error (lower),1.8,frag_rate,lower_mesopelagic
+Natural Variability (upper),52.2,frag_rate,lower_mesopelagic
+w_bbs Sensitivity (upper),42.5,frag_rate,lower_mesopelagic
+K Sensitivity (upper),3.4,frag_rate,lower_mesopelagic
+W_bbl Regression Error (upper),1.9,frag_rate,lower_mesopelagic
+Natural Variability (lower),69.5,contrib_frag_tot_turnover,upper_mesopelagic
+w_bbs Sensitivity (lower),17.2,contrib_frag_tot_turnover,upper_mesopelagic
+K Sensitivity (lower),13.3,contrib_frag_tot_turnover,upper_mesopelagic
+W_bbl Regression Error (lower),0.0,contrib_frag_tot_turnover,upper_mesopelagic
+Natural Variability (upper),69.8,contrib_frag_tot_turnover,upper_mesopelagic
+w_bbs Sensitivity (upper),17.9,contrib_frag_tot_turnover,upper_mesopelagic
+K Sensitivity (upper),12.2,contrib_frag_tot_turnover,upper_mesopelagic
+W_bbl Regression Error (upper),0.0,contrib_frag_tot_turnover,upper_mesopelagic
+Natural Variability (lower),69.2,contrib_frag_tot_turnover,lower_mesopelagic
+w_bbs Sensitivity (lower),28.0,contrib_frag_tot_turnover,lower_mesopelagic
+K Sensitivity (lower),2.8,contrib_frag_tot_turnover,lower_mesopelagic
+W_bbl Regression Error (lower),0.0,contrib_frag_tot_turnover,lower_mesopelagic
+Natural Variability (upper),72.7,contrib_frag_tot_turnover,lower_mesopelagic
+w_bbs Sensitivity (upper),25.6,contrib_frag_tot_turnover,lower_mesopelagic
+K Sensitivity (upper),1.6,contrib_frag_tot_turnover,lower_mesopelagic
+W_bbl Regression Error (upper),0.0,contrib_frag_tot_turnover,lower_mesopelagic

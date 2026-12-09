@@ -1,0 +1,2 @@
+plume_id,SV_m_d,R2_sv,Std_sv,Slope_sv,Intercept_sv,n_layers,accepted,wbbl_positive,retained_for_frag_rates,reject_reason
+WMO_6904240_plume_1,7.52475102047724,-0.03815409669804004,1.4722958687134535,-7.52475102047724,144062.2853708863,17,False,True,False,low_R2

@@ -1,0 +1,13 @@
+category,metric,value,unit,note
+All chlorophyll-a blooms (all floats),n_floats,11.0,count,
+All chlorophyll-a blooms (all floats),n_blooms,69.0,count,
+All chlorophyll-a blooms (all floats),duration_median,21.0,days,IQR: 15.0-30.0
+All chlorophyll-a blooms (all floats),duration_max,83.0,days,
+All chlorophyll-a blooms (all floats),max_chla_median,60.08,mg.m-2,IQR: 46.87-90.97 (max_int_chla_smoothed)
+All chlorophyll-a blooms (all floats),peak_DOY_median,191.0,DOY,IQR: 132.0-226.0
+Co-located plume-bloom pairs,n_matched_pairs,11.0,count,1 excluded as implausible (>100-day cutoff)
+Co-located plume-bloom pairs,start_based_lag_median_all,19.0,days,"n=11, IQR: 11.0-31.0"
+Co-located plume-bloom pairs,start_based_lag_median_excl_flagged,16.5,days,"n=10, IQR: 10.0-27.2"
+Co-located plume-bloom pairs,peak_based_lag_median_all,3.0,days,"n=11, IQR: -2.5-21.0"
+Co-located plume-bloom pairs,peak_based_lag_median_excl_flagged,1.0,days,"n=10, IQR: -3.2-13.5"
+Co-located plume-bloom pairs,daily_integrated_chla_median_excl_flagged,67.43,mg.m-2.d-1,"n=10, IQR: 38.44-89.76"

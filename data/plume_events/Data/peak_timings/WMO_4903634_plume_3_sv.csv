@@ -1,0 +1,2 @@
+plume_id,SV_m_d,R2_sv,Std_sv,SV_theilsen_m_d,SV_theilsen_lo,SV_theilsen_hi,n_layers,accepted,wbbl_positive,retained_for_frag_rates,reject_reason
+WMO_4903634_plume_3,11.53990532507598,0.8389036441845447,0.9106370822883755,16.46920720928471,13.378376965964133,22.13703052488945,20,True,True,True,

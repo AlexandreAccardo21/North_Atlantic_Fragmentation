@@ -1,0 +1,10 @@
+# Versions used to regenerate the released figures (Python 3.13); Python >= 3.10 and pandas 2.x expected.
+numpy==2.3.5
+pandas==2.3.3
+scipy==1.18.1
+matplotlib==3.10.9
+seaborn==0.13.2
+statsmodels==0.15.0
+pingouin==0.7.0
+basemap==2.0.0
+pillow==12.3.0

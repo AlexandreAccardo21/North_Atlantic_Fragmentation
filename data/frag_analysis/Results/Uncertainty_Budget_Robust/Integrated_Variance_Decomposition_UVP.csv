@@ -1,0 +1,11 @@
+variable,term,pct_variance_lower_bound,pct_variance_upper_bound,pct_variance_range_min,pct_variance_range_max
+ffrag (contrib_frag_tot_turnover),natural,58.26,41.53,41.53,58.26
+ffrag (contrib_frag_tot_turnover),ws,34.75,49.05,34.75,49.05
+ffrag (contrib_frag_tot_turnover),k,6.61,9.34,6.61,9.34
+ffrag (contrib_frag_tot_turnover),wbbl,0.00,0.00,0.00,0.00
+ffrag (contrib_frag_tot_turnover),Q,0.38,0.07,0.07,0.38
+DbblUVP (frag_rate),natural,28.95,58.00,28.95,58.00
+DbblUVP (frag_rate),ws,54.36,29.93,29.93,54.36
+DbblUVP (frag_rate),k,14.96,11.35,11.35,14.96
+DbblUVP (frag_rate),wbbl,0.68,0.65,0.65,0.68
+DbblUVP (frag_rate),Q,1.05,0.06,0.06,1.05

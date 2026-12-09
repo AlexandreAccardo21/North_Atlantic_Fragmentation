@@ -1,0 +1,16 @@
+category,metric,value,unit,note
+"Basin-scale (per plume event, mesopelagic)",n_plume_events,17,count,
+"Basin-scale (per plume event, mesopelagic)",mean,1.978,ind/m3,
+"Basin-scale (per plume event, mesopelagic)",median,1.991,ind/m3,
+"Basin-scale (per plume event, mesopelagic)",std,1.059,ind/m3,
+"Basin-scale (per plume event, mesopelagic)",min,0.532,ind/m3,WMO_2903794_plume_1
+"Basin-scale (per plume event, mesopelagic)",max,4.977,ind/m3,WMO_4903659_plume_1
+"Basin-scale (per plume event, mesopelagic)",fold_range_max_over_min,9.36,ratio,
+"Basin-scale (per plume event, mesopelagic)",CV,53.6,%,std / mean
+"Basin-scale (per plume event, mesopelagic)",robust_CV,28.0,%,MAD / median
+Mesopelagic vertical profile (median + bootstrap CI),depth_range,225-975,m,"16 depth bins, n=17-17 plume events per bin"
+Mesopelagic vertical profile (median + bootstrap CI),mean_of_depth_medians,1.564,ind/m3,average of the per-depth-bin medians
+Mesopelagic vertical profile (median + bootstrap CI),peak_concentration,2.533,ind/m3,at 425 m
+Mesopelagic vertical profile (median + bootstrap CI),trough_concentration,0.757,ind/m3,at 925 m
+Mesopelagic vertical profile (median + bootstrap CI),mean_CI_width,2.11,ind/m3,average (ci_high - ci_low) across meso depth bins
+Mesopelagic vertical profile (median + bootstrap CI),depth_bins_with_CI_touching_zero,5,count,of 16 mesopelagic depth bins

@@ -1,0 +1,4 @@
+depth_layer,n_depth_bins,contrib_frag_tot_turnover_median_mean,total_uncert_lower_mean,total_uncert_upper_mean,combined_band_min_across_bins,combined_band_max_across_bins
+upper_mesopelagic_200_400,4,0.3753,0.4103,0.4314,-0.2487,0.8332
+mid_mesopelagic_400_800,8,0.3713,0.5314,0.4976,-1.1892,1.2681
+lower_mesopelagic_800_1000,2,-0.0419,1.4731,1.1982,-1.6529,1.4439
