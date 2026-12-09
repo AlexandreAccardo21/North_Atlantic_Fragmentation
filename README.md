@@ -81,19 +81,6 @@ Running the pipeline from the distributed data reproduces the distributed result
 | Figs S11–S12 – bloom detection and map | `Figure_S11_S12.py` |
 | Fig. S14 – backscattering-efficiency calibration | `Figure_S14_Qbb_calibration.py` |
 
-## Backscattering efficiency (C_BBP = Qbb) – calibration and uncertainty term
-
-bbl_UVP = Qbb × Σ NᵢAᵢ, with Qbb = 0.024 (Briggs et al., 2013). Because the backscattering-spike signal bbl_BBP does not depend on Qbb, the effective efficiency of the sampled particles is Q_eff = 0.024 × bbl_BBP / bbl_UVP (the sensor volume cancels out of population averages). `Compute_Qbb_calibration_sensitivity.py` gives:
-
-| Quantity | Value |
-|---|---|
-| Basin Q_eff (median of 17 plume medians, 95% bootstrap CI) | 0.027 (0.023–0.031) |
-| Q_eff by layer (200–400 / 400–600 / 600–800 / 800–1000 m) | 0.025 / 0.027 / 0.027 / 0.027 |
-| Q_eff, full float time series (20,179 paired 25-dbar bins) | 0.024 |
-| Inter-plume range (P10–P90) | 0.017–0.041 (0.019–0.039) |
-
-0.024 is kept as the central value, so that the agreement between the UVP6- and spike-based estimates remains an independent test. The calibration is used to bound a fifth uncertainty term, **δ_Q**, added in quadrature to the robust budget (Qbb at 0.0229 and 0.0306; rates recomputed exactly, see `Frag_functions.rescale_rates_for_qbb`): it accounts for ≤ 1.3% (D_bbl) and ≤ 1.9% (f_frag) of the layer-integrated variance (Supplementary Section 1.2). Factor-2 and factor-3 ranges are given as worst cases in `Qbb_calibration/*_Qbb_range_x2|x3.csv`. With plume-specific efficiencies, median D_bbl changes from 0.023 to 0.023 d⁻¹ (200–400 m) and 0.015 to 0.013 d⁻¹ (400–800 m), f_frag from 37.6% to 36.4% and 40.9% to 42.9%, the plume ranking is preserved (Spearman ρ = 0.985) and the Rhizaria correlation is unchanged (mesopelagic ρ = 0.64 → 0.63, p_perm = 0.007 → 0.008).
-
 ## Data sources
 
 * BGC-Argo float data: Argo Global Data Assembly Centre (Argo, 2000; https://doi.org/10.17882/42182), floats listed in Table S4.
