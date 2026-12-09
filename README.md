@@ -1,4 +1,4 @@
-# Mesopelagic particle fragmentation in the North Atlantic from BGC-Argo floats — code and data
+# Mesopelagic Particle Fragmentation in the North Atlantic Covaries with Rhizaria Abundance — code and data
 
 Code and processed data to reproduce the analyses, tables and figures of:
 
@@ -101,11 +101,6 @@ bbl_UVP = Qbb × Σ NᵢAᵢ, with Qbb = 0.024 (Briggs et al., 2013). Because th
 * Mesoscale eddies: TOEddies atlas colocated with Argo profiles (Laxenaire et al., 2024, https://doi.org/10.17882/102877).
 * Briggs et al. (2020) North Atlantic float data (`data/frag_analysis/Briggs_et_al_2020_dataframe.csv`).
 
-## Known limitations
-
-* **Provenance of three predictor tables.** The scripts that build `data/predictors/zooplankton/zooplankton_df_for_pca_new.csv` (per-plume Rhizaria/copepod concentrations), `data/predictors/particles/particles_df_for_pca_new.csv` and `data/predictors/blooms/North_Atlantic_bloom_metrics_for_PCA.csv` are not included; the tables themselves are.
-* **Raw-data steps.** `Initialization_rates*.py`, `Distance_from_bottom_filter_diagnose_BBP.py`, `make_processed_extracts_from_raw.py` and the TOEddies notebook need the raw files of `data/raw/`, which are not distributed (see `data/raw/README.md`). The classifier validation needs the APERO EcoTaxa exports (EcoTaxa account required) and the embedded-model archive (`Mglob_20220421`).
-* **Seafloor filter in the proxy comparison.** In `bbl_vs_bbp_uvp_v2_NEW.py`, the 1,000-m seafloor filter is not applied to the paired-bin comparison (SI Section 1.1); the fragmentation pipeline itself applies it.
 
 ## Licence
 
